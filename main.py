@@ -1,12 +1,17 @@
 #!/usr/bin/env python3
-"""Write the one-line grilled cheese recipe to /output/entry.txt."""
+"""Write the one-line grilled cheese recipe to /output/entry.txt.
+
+v2 push: mayo-Parmesan crust, three grated cheeses at 35g each
+(sharp cheddar for flavour, Gruyere for nutty melt, mozzarella for
+pull), steam lid, and a rack rest so the crust stays shattering.
+"""
 
 import os
 
 ENTRY = (
-    "Spread 1 tsp mayo edge-to-edge outside 2 thick sourdough slices, "
-    "fill with 50g each grated sharp cheddar and Gruyere, cook in a dry "
-    "pan on low 4 min a side, lid on for the first 2, then rest 1 min."
+    "Mayo-Parmesan 2 thick sourdough slices outside, fill 35g each "
+    "grated sharp cheddar, Gruyere, mozzarella, grill low 3 min a side, "
+    "lid on first 2, rest 1 min on a rack: shattering crust, endless pull."
 )
 
 
@@ -15,6 +20,7 @@ def main() -> None:
     assert 1 <= len(ENTRY) <= 200, len(ENTRY)
     assert ENTRY.strip() == ENTRY and "\n" not in ENTRY
     assert ENTRY.endswith(".") and ENTRY.count(".") == 1
+    assert not any(mark in ENTRY for mark in "!?;")
     for out_dir in ("/output", os.path.join(".", "output")):
         try:
             os.makedirs(out_dir, exist_ok=True)
