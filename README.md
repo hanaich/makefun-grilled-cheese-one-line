@@ -9,10 +9,10 @@ Entry for the make.fun bounty
 one sentence, 200 characters or fewer, that a stranger could cook a perfect
 grilled cheese from — crisp, golden, and molten in the middle.
 
-v2 line (198 characters): mayo-Parmesan crust on thick sourdough, 35g each
-grated sharp cheddar, Gruyere and mozzarella, grilled low 3 minutes a side
-with a steam lid for the first 2, rested 1 minute on a rack so the crust
-stays shattering and the pull stays endless.
+v3 line (199 characters): toast the insides of two thick sourdough slices
+in foaming butter first — the anti-soggy move — then pile 50g grated
+Gruyère and 40g cheddar to the edges, cap, melt under a lid on low for
+3 minutes, flip 2 minutes till deep gold, rest 1: crisp shell, lava pull.
 
 `main.py` writes the single sentence to `/output/entry.txt` (falling back to
 `./output/entry.txt`), with no trailing newline, and verifies the gate
